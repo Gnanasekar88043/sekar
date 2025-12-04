@@ -1,0 +1,265 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GNANA SEKAR - CAD & Visualization Portfolio</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Oswald:wght@200..700&family=Inter:wght@400;700;900&display=swap');
+        
+        /* Custom Font Setup */
+        .font-impact {
+            font-family: 'Oswald', sans-serif; /* Using Oswald as a close replacement for the bold, condensed look */
+            line-height: 0.9;
+        }
+        .font-body {
+            font-family: 'Inter', sans-serif;
+        }
+
+        /* Full page styling for the dramatic black background */
+        body {
+            background-color: #000000;
+            color: #ffffff;
+            scroll-behavior: smooth;
+        }
+
+        /* Custom scrollbar to match the theme */
+        ::-webkit-scrollbar {
+            width: 8px;
+        }
+        ::-webkit-scrollbar-track {
+            background: #1a1a1a;
+        }
+        ::-webkit-scrollbar-thumb {
+            background: #FF0000;
+            border-radius: 4px;
+        }
+    </style>
+</head>
+<body class="font-body">
+
+    <!-- Tailwind CSS configuration for custom colors -->
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        'primary-red': '#FF0000',
+                        'dark-black': '#000000',
+                        'light-gray': '#cccccc',
+                    },
+                }
+            }
+        }
+    </script>
+
+    <!-- Navigation (Simple, fixed top-right like the logo in the video) -->
+    <nav class="fixed top-0 right-0 p-4 text-sm z-50">
+        <a href="#summary" class="text-light-gray hover:text-primary-red transition-colors mx-2">SUMMARY</a>
+        <a href="#projects" class="text-light-gray hover:text-primary-red transition-colors mx-2">PROJECTS</a>
+        <a href="#skills" class="text-light-gray hover:text-primary-red transition-colors mx-2">SKILLS</a>
+    </nav>
+
+    <!-- SECTION 1: COVER / INTRO (Replicating the dramatic red background and large text) -->
+    <section id="cover" class="relative min-h-screen flex items-center justify-center p-4 overflow-hidden">
+        
+        <!-- Background Overlay (Matching the red industrial feel) -->
+        <div class="absolute inset-0 bg-primary-red opacity-80 z-0"></div>
+        <div class="absolute inset-0 bg-[url('https://placehold.co/1920x1080/000000/FF0000?text=ENGINEERING+GRID')] bg-cover bg-center mix-blend-multiply opacity-50 z-0"></div>
+
+        <div class="relative z-10 max-w-6xl w-full text-center">
+            <h1 class="text-8xl md:text-[14rem] font-extrabold text-dark-black font-impact uppercase tracking-tight">
+                CAD
+                <span class="block text-4xl md:text-8xl text-white italic font-body font-light -mt-8 md:-mt-16">
+                    design
+                </span>
+            </h1>
+            <p class="text-lg md:text-3xl text-white mt-6 font-body font-semibold">
+                GNANA SEKAR | AERONAUTICAL ENGINEERING
+            </p>
+            <p class="text-sm text-white mt-2">
+                Eager to learn, hard work, and talented. Seeking a SolidWorks/CATIA internship.
+            </p>
+        </div>
+    </section>
+
+    <!-- SECTION 2: SUMMARY / IMPORTANCE (High contrast text on black) -->
+    <section id="summary" class="bg-dark-black py-20 px-4 md:px-10 flex flex-col md:flex-row items-start max-w-7xl mx-auto">
+        
+        <div class="md:w-1/3 mb-10 md:mb-0">
+            <h2 class="text-6xl md:text-8xl font-impact text-primary-red uppercase">
+                Core<br>Focus
+            </h2>
+        </div>
+        
+        <div class="md:w-2/3 md:pl-10 text-light-gray">
+            <h3 class="text-2xl font-semibold mb-4 text-white">MOTIVATED & SKILLED</h3>
+            <p class="text-lg mb-6">
+                Motivated aeronautical engineering student with strong fundamentals in design, problem-solving, and technical analysis. 
+                Skilled in CAD tools like **SolidWorks/Onshape** and **Blender** for 3D visualization. 
+                Interested in aircraft systems, simulation, and modern aerospace technologies. 
+                A quick learner with good teamwork and communication skills, actively expanding knowledge in **Python** for automation.
+            </p>
+
+            <div class="mt-8 pt-6 border-t border-primary-red/50">
+                <p class="text-sm italic">
+                    "Just a man who wants to learn hard work and talented."
+                </p>
+            </div>
+        </div>
+    </section>
+    
+    <!-- SECTION 3: CORE SKILLS / CHANNELS (Using images and structured text) -->
+    <section id="skills" class="bg-dark-black py-20 px-4">
+        <div class="max-w-7xl mx-auto">
+            <div class="text-center md:text-right">
+                <h2 class="text-6xl md:text-9xl font-impact text-primary-red uppercase leading-none mb-10">
+                    Technical<br class="hidden md:block">Stack
+                </h2>
+            </div>
+
+            <div class="grid md:grid-cols-3 gap-8 mt-10">
+                
+                <!-- Skill Card 1: CAD & Drafting -->
+                <div class="bg-primary-red/10 p-6 rounded-lg border border-primary-red transition duration-300 hover:bg-primary-red/20">
+                    <h4 class="text-3xl font-impact text-primary-red mb-3">DRAFTING</h4>
+                    <ul class="list-disc list-inside space-y-2 text-lg text-light-gray">
+                        <li>AutoCAD (2D & 3D)</li>
+                        <li>2D Auto CAD</li>
+                        <li>Technical Drawings</li>
+                        <li>Measurements & Drafting Setup</li>
+                    </ul>
+                </div>
+
+                <!-- Skill Card 2: 3D Modeling & Visualization -->
+                <div class="bg-primary-red/10 p-6 rounded-lg border border-primary-red transition duration-300 hover:bg-primary-red/20">
+                    <h4 class="text-3xl font-impact text-primary-red mb-3">MODELING & VISUALIZATION</h4>
+                    <ul class="list-disc list-inside space-y-2 text-lg text-light-gray">
+                        <li>3D Model Creation</li>
+                        <li>Blender (3D Visualization)</li>
+                        <li>SolidWorks / Onshape (Tools of Interest)</li>
+                        <li>CAD Visualization</li>
+                    </ul>
+                </div>
+
+                <!-- Skill Card 3: Analysis & Automation -->
+                <div class="bg-primary-red/10 p-6 rounded-lg border border-primary-red transition duration-300 hover:bg-primary-red/20">
+                    <h4 class="text-3xl font-impact text-primary-red mb-3">ANALYSIS & CODE</h4>
+                    <ul class="list-disc list-inside space-y-2 text-lg text-light-gray">
+                        <li>MATLAB (Data Analysis)</li>
+                        <li>Python (Currently Learning)</li>
+                        <li>Numerical Data Handling</li>
+                        <li>Simple Script Development</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SECTION 4: PROJECTS (Replicating the split-screen, image-heavy layout) -->
+    <section id="projects" class="bg-primary-red/5 py-20 px-4">
+        <div class="max-w-7xl mx-auto">
+            <h2 class="text-6xl md:text-9xl font-impact text-primary-red uppercase mb-10 text-center">
+                Key Projects
+            </h2>
+
+            <!-- Project 1: AutoCAD Duct Layout -->
+            <div class="flex flex-col md:flex-row items-stretch bg-dark-black rounded-lg shadow-xl mb-12 overflow-hidden">
+                <!-- Image Placeholder (Left) -->
+                <div class="md:w-1/2 bg-primary-red/20 flex items-center justify-center p-8">
+                    <img src="https://placehold.co/600x400/FF0000/000000?text=2D+DUCT+LAYOUT" alt="Placeholder for AutoCAD 2D Drafting" class="w-full h-auto object-cover rounded shadow-lg transition-transform duration-500 hover:scale-[1.02]">
+                </div>
+                
+                <!-- Text Content (Right) -->
+                <div class="md:w-1/2 p-8 md:p-12">
+                    <h3 class="text-4xl font-impact text-primary-red mb-4 uppercase">AutoCAD Drafting</h3>
+                    <h4 class="text-xl font-semibold mb-3 text-white">2D Duct Layout Design</h4>
+                    <p class="text-light-gray mb-4">
+                        Collaborated with a team to design a **2D duct layout using AutoCAD (2D Drafting)**. Responsible for measurements, drafting setup, and clean drafting.
+                    </p>
+                    <p class="text-light-gray italic text-sm">
+                        *Focus on accurate layer management and proper dimensional control. Completed the project within the deadline with good accuracy.*
+                    </p>
+                </div>
+            </div>
+
+            <!-- Project 2: MATLAB Analysis -->
+            <div class="flex flex-col md:flex-row-reverse items-stretch bg-dark-black rounded-lg shadow-xl overflow-hidden">
+                <!-- Image Placeholder (Right) -->
+                <div class="md:w-1/2 bg-primary-red/20 flex items-center justify-center p-8">
+                    <img src="https://placehold.co/600x400/FF0000/000000?text=MATLAB+DATA+VISUALIZATION" alt="Placeholder for MATLAB Data Visualization" class="w-full h-auto object-cover rounded shadow-lg transition-transform duration-500 hover:scale-[1.02]">
+                </div>
+                
+                <!-- Text Content (Left) -->
+                <div class="md:w-1/2 p-8 md:p-12">
+                    <h3 class="text-4xl font-impact text-primary-red mb-4 uppercase">MATLAB Project</h3>
+                    <h4 class="text-xl font-semibold mb-3 text-white">Numerical Data Analysis and Scripting</h4>
+                    <p class="text-light-gray mb-4">
+                        Assisted in analyzing numerical data and creating graphs using **MATLAB**. Developed simple scripts for calculations and data visualization, demonstrating computational problem-solving.
+                    </p>
+                    <p class="text-light-gray italic text-sm">
+                        *Worked with teammates to verify results and improve accuracy. Documented findings and helped prepare the project summary.*
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SECTION 5: EDUCATION & CONTACT / STRATEGY (Clean, final section) -->
+    <section class="bg-dark-black py-20 px-4">
+        <div class="max-w-7xl mx-auto grid md:grid-cols-2 gap-12">
+            
+            <!-- Education Column -->
+            <div>
+                <h2 class="text-5xl font-impact text-white uppercase mb-6 border-b-4 border-primary-red pb-2">Education</h2>
+                
+                <div class="mb-6">
+                    <h3 class="text-2xl font-semibold text-primary-red">BACHELOR OF AERONAUTICAL ENGINEERING</h3>
+                    <p class="text-lg text-light-gray">KCG COLLEGE TECHNOLOGY</p>
+                    <p class="text-sm italic text-light-gray/70">May 2025 - Oct 2029</p>
+                    <ul class="list-disc list-inside mt-2 text-light-gray ml-4">
+                        <li>Strong organizational and structuring skills</li>
+                        <li>Excellent ability to structure tasks, projects, and information</li>
+                    </ul>
+                </div>
+
+                <div>
+                    <h3 class="text-2xl font-semibold text-primary-red">COMPUTER SCIENCE</h3>
+                    <p class="text-lg text-light-gray">Avichi higher secondary school</p>
+                    <p class="text-sm italic text-light-gray/70">June 2024 - April 2025</p>
+                    <ul class="list-disc list-inside mt-2 text-light-gray ml-4">
+                        <li>Completed Higher Secondary Education (12th Standard) with consistent academic performance.</li>
+                    </ul>
+                </div>
+            </div>
+
+            <!-- Contact & Next Steps Column -->
+            <div>
+                <h2 class="text-5xl font-impact text-white uppercase mb-6 border-b-4 border-primary-red pb-2">Connect</h2>
+                
+                <p class="text-light-gray text-lg mb-4">
+                    Ready to bring technical rigor and a keen eye for visualization to your team. Let's discuss how my CAD, 3D modeling, and analytical skills can contribute to your projects.
+                </p>
+
+                <div class="space-y-4">
+                    <div class="flex items-center space-x-3">
+                        <svg class="w-6 h-6 text-primary-red" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"></path></svg>
+                        <span class="text-light-gray text-xl">gnanasekar88043@gmail.com</span>
+                    </div>
+                    <div class="flex items-center space-x-3">
+                        <svg class="w-6 h-6 text-primary-red" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.128a11.042 11.042 0 005.516 5.516l1.128-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"></path></svg>
+                        <span class="text-light-gray text-xl">6385694980</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-dark-black border-t border-primary-red/50 text-center p-6">
+        <p class="text-xs text-light-gray/50">&copy; 2025 GNANA SEKAR. Visualization Portfolio.</p>
+    </footer>
+
+</body>
+</html>
